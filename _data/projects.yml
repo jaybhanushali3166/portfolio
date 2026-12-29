@@ -8,13 +8,6 @@
     - label: Instagram
       url: https://www.instagram.com/beyond.localhost
 
-- name: Ripple
-  summary: A graph-based AI agent product, built for a hackathon.
-  meta: Hackathon · Graph · AI agents
-  links:
-    - label: Live site
-      url: https://ripple-graph-hackathon.onrender.com/
-
 - name: FolioTweak
   summary: AI-powered tool to tailor your resume to any job description with reviewable changes and multiple export formats.
   meta: Product · AI · Resume
